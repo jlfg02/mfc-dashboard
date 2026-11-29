@@ -177,5 +177,30 @@
     "img": "heatmaps/2026-11-21_2T.webp"
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "label": "vs ADF",
+  "kind": "Liga RFFM",
+  "minutesPlayed": 60,
+  "note": "Victoria. 60 min de 6 pivote: 1ª parte completa y 20 min de la 2ª.",
+  "halves": [
+   {
+    "half": 1,
+    "def": 18,
+    "mid": 46,
+    "att": 36,
+    "minutes": 40,
+    "img": "heatmaps/2026-11-29_1T.webp"
+   },
+   {
+    "half": 2,
+    "def": 17,
+    "mid": 72,
+    "att": 11,
+    "minutes": 20,
+    "img": "heatmaps/2026-11-29_2T.webp"
+   }
+  ]
  }
 ]
