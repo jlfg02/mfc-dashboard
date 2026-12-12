@@ -202,5 +202,30 @@
     "img": "heatmaps/2026-11-29_2T.webp"
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "label": "vs Sanse",
+  "kind": "Liga RFFM",
+  "minutesPlayed": 40,
+  "note": "Derrota 1-2 vs el líder. ~20 min por parte: de 6 en la 1ª y más adelantado en la 2ª.",
+  "halves": [
+   {
+    "half": 1,
+    "def": 21,
+    "mid": 61,
+    "att": 18,
+    "minutes": 20,
+    "img": "heatmaps/2026-12-12_1T.webp"
+   },
+   {
+    "half": 2,
+    "def": 13,
+    "mid": 39,
+    "att": 48,
+    "minutes": 20,
+    "img": "heatmaps/2026-12-12_2T.webp"
+   }
+  ]
  }
 ]
